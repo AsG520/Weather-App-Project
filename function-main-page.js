@@ -60,7 +60,7 @@ function displayWeatherInfo(data) {
     } = data;
 
     humidityPercentageDisplay.value = `${Math.floor(humidity)}`;
-    temperatureDisplay.value = `${Math.floor((temp - 273.15).toFixed(1))}`;
+    temperatureDisplay.textContent = `${Math.floor((temp - 273.15).toFixed(1))}` + " °C"
     windSpeedDisplay.value = `${Math.floor(speed * 3.6)}`;
     pressureDisplay.value = `${Math.floor(pressure / 10)}`;
     descriptionDisplay.innerHTML = `${description}`;
