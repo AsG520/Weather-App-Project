@@ -28,7 +28,7 @@ h1:hover {
 
 /* HTML Classes */
 .container {
-    height: 440px;
+    height: 505px;
     width: 350px;
     background-color: rgba(29, 28, 67, 0.5);
     box-shadow: 0px 0px 20px 2px white;
@@ -52,13 +52,14 @@ h1:hover {
     opacity: 0;
     animation: fadeOut 7s forwards;
     position: absolute;
-    transform: translateY(55px);
+    transform: translateY(85px);
 }
 
 /* HTML IDs */ 
 #first-name-field,
 #email-address-field,
-#email-password-field {
+#email-password-field, 
+#confirm-password-field {
     width: 275px;
     height: 40px;
     border-top: none;
@@ -87,7 +88,8 @@ h1:hover {
 
 #first-name-field::placeholder,
 #email-address-field::placeholder,
-#email-password-field::placeholder {
+#email-password-field::placeholder, 
+#confirm-password-field::placeholder {
     color: white;
 }
 
@@ -114,7 +116,8 @@ h1:hover {
 
 #email-address-details,
 #email-password-details,
-#first-name-details {
+#first-name-details, 
+#confirm-password-details {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -124,6 +127,11 @@ h1:hover {
 
 #login-word:hover {
     font-weight: 900;
+}
+
+/* HTML Pseudo-Element Notation */
+input[type="password"]::-ms-reveal {
+    filter: invert(100%);
 }
 
 /* HTML @keyframes Animations */

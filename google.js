@@ -11,7 +11,7 @@ import {
     setDoc,
     updateDoc,
     doc,
-    getDoc,
+    getDoc, 
     collection,
     query,
     where,
@@ -41,15 +41,14 @@ const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
 
-function customAlert(message) {
-    const alertBox = document.getElementById("customAlert");
-
-    document.getElementById("alertText").textContent = message;
-    alertBox.style.display = "block";
-
-    setTimeout(() => {
-        alertBox.style.display = "none";
-    }, 3000); 
+function showMessage(message, divId) {
+    var messageDiv = document.getElementById(divId);
+    messageDiv.style.display = "block";
+    messageDiv.innerHTML = message;
+    messageDiv.style.opacity = 1;
+    setTimeout(function() {
+        messageDiv.style.opacity = 0;
+    }, 5000)
 }
 
 const forgotPassword = document.getElementById("forgot-password-word");
@@ -59,18 +58,18 @@ if (forgotPassword) {
         const email = document.getElementById("email-field").value.trim().toLowerCase();
 
         if (!email) {
-            customAlert("Please enter your email first.");
+            showMessage("Please try again later.", "signInMessage");
             return;
         }
 
         try {
             await sendPasswordResetEmail(auth, email); 
-            customAlert("Password reset email sent. Check your inbox. (It may appear in Spam/Trash)");
+            showMessage("Password reset email sent. Check your inbox. (It may appear in Spam/Trash)", "signInMessage");
         } catch (error) {
             if (error.code === "auth/user-not-found") {
-                customAlert("No account found with this email.");
+                showMessage("No account found with this email.", "signInMessage");
             } else {
-                customAlert("Unable to send reset email.");
+                showMessage("Unable to send reset email.", "signInMessage");
                 console.log(error);
             }
         }

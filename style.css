@@ -149,6 +149,10 @@ h1:hover {
     color: white;
 }
 
+input[type="password"]::-ms-reveal {
+    filter: invert(100%);
+}
+
 /* HTML @keyframes Animations */
 @keyframes fadeIn {
     0% {
