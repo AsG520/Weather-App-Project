@@ -2,6 +2,7 @@
 
 ## Table of Contents
 - Disclaimer
+- Summary of App
 - Features in App
 - How it Works
 - Requirements
@@ -13,6 +14,8 @@
 - JavaScript: 381 lines - Credit, AsG520 (33.7% of 1,343 lines).
 - HTML: 340 lines - Credit, AsG520 (33.9% of 1,343 lines).
 - CSS: 622 lines - Credit, AsG520 (32.4% of 1,343 lines).
+
+## Summary of App
 
 ## Features in App
 - Secure User Authentication - Users can create an account, sign in and access their data using Firebase Authentication.
