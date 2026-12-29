@@ -1,26 +1,12 @@
 # Weather App Project
 
 ## Table of Contents
-- Video Clip of App
-- Visuals of App
 - Features in App
 - How it Works
 - Requirements
 - How to Run
 - References
 - Team
-
-## Video Clip of App 
-- Coming Soon!
-
-## Visual of Weather App - Main Page
-- Coming Soon!
-
-## Visual of Weather App - Login Page
-- Coming Soon!
- 
-## Visual of Weather App - Account Registration Page
-- Coming Soon!
 
 ## Features in App
 - Secure User Authentication - Users can create an account, sign in and access their data using Firebase Authentication.
