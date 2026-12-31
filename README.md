@@ -16,6 +16,7 @@
 - CSS: 622 lines - Credit, AsG520 (32.4% of 1,343 lines).
 
 ## Summary of App
+Get access to the most up-to-date weather statistics with the OpenWeather API, which include humidity percentage, wind speed in kilometres per hour, pressure in kilopascals, and wind angle in theta. Create an account with your email address or sign in with your Google account inside the nice, visually appealing screens enhanced with Firebase authentication. Enter your location in the modern search bar and click the icon beside it to confirm your search. The API will give you the Celsius temperature and generate an associated visual icon depending on the weather condition, along with four statistics discussed earlier. Share this with your friends and family to help you plan outfits, commutes, travel, and safety without waiting for a TV broadcast. What are you waiting for? Put hyper-local, real-time atmospheric data right in your pocket. 
 
 ## Features in App
 - Secure User Authentication - Users can create an account, sign in and access their data using Firebase Authentication.
